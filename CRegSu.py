@@ -12,8 +12,8 @@ from selenium.webdriver.common.keys import Keys
 
 LOGIN_URL = 'https://suis.sabanciuniv.edu/prod/twbkwbis.P_SabanciLogin'
 SUB_LINK_AFTER_LOGIN = 'https://suis.sabanciuniv.edu/prod/bwskfreg.P_AltPin'
-USERNAME = 'tolgabasak'
-PASSWORD = 'Tb_843749'
+USERNAME = '*'
+PASSWORD = '*'
 
 BASE_URL = 'https://suis.sabanciuniv.edu/prod/bwckschd.p_disp_detail_sched?term_in=202301&crn_in='
 CRN_LIST = ['10135', '10147', '10172', '10173', '10175', '10180']
